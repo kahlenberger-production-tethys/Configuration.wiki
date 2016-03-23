@@ -5,6 +5,6 @@ Welcome to the Configuration wiki!
 
 `cd; mkdir workspace; cd workspace; git clone https://github.com/kahlenberger-production-tethys/Configuration`
 
-...b) INITIALIZE :: Copy-n-Paste into a terminal .../Configuration/INIT-Runtime.sh
+...b) INITIALIZE-ing :: Copy-n-Paste into a terminal .../Configuration/INIT-Runtime.sh
 
 `/bin/bash Configuration/INIT-Runtime.sh`
